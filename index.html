@@ -28,8 +28,8 @@
   <style>html{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;background:#12110b}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}body{background:#12110b;margin:0}.abertura-on body{overflow:hidden}html:not(.js-pronto) .cardapio{margin-top:0!important}.abertura-on .nav,.abertura-on [data-ui],.abertura-on .hero__p{opacity:0}</style>
   <link rel="preload" href="./fonts/gambetta.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./img/ferramentas/caneta.webp" as="image">
-  <script type="module" crossorigin src="./assets/index-D4POCMMX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BLn4ZTPQ.css">
+  <script type="module" crossorigin src="./assets/index-i8waeSDP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DJ5f0xnD.css">
 </head>
 <body>
   <a class="pular-conteudo" href="#cardapio">Pular para os serviços</a>
@@ -47,7 +47,25 @@
       <a href="#duvidas">Dúvidas</a>
     </nav>
     <button class="botao botao--claro botao--seta nav__cta" type="button" data-agendar>Agendar</button>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span><i aria-hidden="true"></i></button>
   </header>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menu">
+      <a href="#cardapio">Procedimentos e valores</a>
+      <a href="#cortes">Resultados</a>
+      <a href="#quem">A Beatriz</a>
+      <a href="#endereco">Endereço e horários</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="menu__pe">
+      <button class="botao botao--claro" type="button" data-agendar>Agendar horário</button>
+      <a class="botao botao--linha" href="https://wa.me/" target="_blank" rel="noopener" data-zap>Chamar no WhatsApp</a>
+    </div>
+  </div>
+  <div class="barra" role="region" aria-label="Agendar">
+    <button class="botao botao--claro" type="button" data-agendar>Agendar horário</button>
+    <a class="botao botao--linha" href="https://wa.me/" target="_blank" rel="noopener" data-zap>WhatsApp</a>
+  </div>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
@@ -77,7 +95,7 @@
         <canvas class="hero__gl" aria-hidden="true"></canvas>
         <p class="hero__status mono" data-ui><svg class="estrela" aria-hidden="true"><use href="#estrela"/></svg><span data-status>Jardim Ingá, Luziânia · com hora marcada</span></p>
         <div class="hero__base" data-ui>
-          <p class="hero__texto">Designer de sobrancelhas há mais de 6 anos, especialista em naturalidade. <strong>Escolha o procedimento e peça seu horário pelo WhatsApp.</strong></p>
+          <p class="hero__texto"><span class="hero__quem">Designer de sobrancelhas há mais de 6 anos, especialista em naturalidade.</span> <strong>Escolha o procedimento e peça seu horário pelo WhatsApp.</strong></p>
           <div class="hero__botoes">
             <button class="botao botao--claro botao--seta" type="button" data-agendar>Agendar horário</button>
             <a class="botao botao--linha" href="#cortes">Ver resultados</a>
@@ -271,6 +289,7 @@
             <div class="corte__pe"><h3>Design personalizado</h3><span class="corte__preco">R$ 40</span><button class="corte__agendar" type="button" data-agendar="0" data-corte="Design personalizado">Quero este</button></div>
           </li>
         </ul>
+        <p class="cortes__conta" aria-hidden="true">1 de 6</p>
       </div>
     </section>
 
